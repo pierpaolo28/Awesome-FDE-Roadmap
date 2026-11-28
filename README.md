@@ -348,6 +348,7 @@ When a client asks for a feature, the FDE uses the **"Three Whys"** to find the 
 *   **The SOW (Statement of Work):** This is your shield against "Scope Creep". It defines exactly where your job ends.
 *   **The MVA (Minimum Viable Architecture):** Don't over-engineer. Design the simplest version on GCP (e.g., Cloud Run + BigQuery) that proves the value in < 30 days.
 *   **The Technical Demo:** An FDE demo is not a feature tour. It is a **Value Narrative**. Show how the data moves from their messy legacy system into a clean AI-driven insight.
+*   **[AI Delivery Brief (template)](https://rohitraj.tech/examples/ai-delivery-brief.md):** A one-page acceptance brief that makes the customer write down the workflow, authorization rules, excluded actions and receiving owner before an FDE builds anything.
 
 ### 🚩 Red Flags for FDEs
 *If you see these during discovery, escalate immediately:*
