@@ -427,6 +427,11 @@ Incorporate a **"Case Study Rubric"**—a checklist of what a "Senior" vs. "Juni
 
 ---
 
+### 🎯 Interview Prep Guides
+*   **[Forward Deployed Engineer Interview](https://github.com/design-gurus/forward-deployed-engineer-interview):** Free, CC BY 4.0 guide to each round of the FDE loop (decomposition, discovery and scoping, the learning round, applied AI system design) and the reported loops at Palantir, OpenAI, Anthropic, Google, and Cognition, so you can practice the C.A.S.E. steps against the rounds companies actually run.
+
+---
+
 ## 📂 Artifact Templates (Copy-Paste)
 
 In the field, your documentation is your contract. Use these templates to define reality, manage expectations, and prove value.
