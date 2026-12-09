@@ -417,6 +417,7 @@ When given a case study, do not start coding. Use this four-step diagnostic appr
 *   **[OpenAI & Morgan Stanley](https://openai.com/customer-stories/morgan-stanley):** How FDEs turned 100,000+ PDFs of financial research into an internal "Assistant" that maintains the bank's strict compliance standards.
 *   **[Scale AI & the US Army](https://scale.com/blog/scale-ai-dod-expand-army-rd-partnership):** Deploying computer vision models to the "Tactical Edge"—processing satellite and drone data where internet is intermittent.
 *   **[Google Cloud & Ford](https://corporate.ford.com//articles/products/ford-and-google-to-accelerate-auto-innovation/):** Using GCP to modernize manufacturing and deploy AI across the supply chain.
+*   **[Shiwu AI Studio: SME order-entry automation field notes](https://superjunjie1999.github.io/shiwu-studio/wen1.html):** A solo practitioner's first-hand field guide (in Chinese) on why small-factory order entry breaks and how AI-assisted entry fixes it — scoping, cost math, and what still needs human review.
 
 ---
 
